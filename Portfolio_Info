@@ -1,0 +1,19 @@
+qa-automation-portfolio/
+│
+├── api-automation-framework/
+│   ├── tests/
+│   ├── data/
+│   ├── utils/
+│   ├── README.md
+│
+├── playwright-ui-automation/
+│   ├── tests/
+│   ├── pages/
+│   ├── README.md
+│
+├── qa-metrics-dashboard/
+│   ├── data/
+│   ├── dashboard.py
+│   ├── README.md
+│
+└── README.md
